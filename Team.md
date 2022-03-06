@@ -1,5 +1,5 @@
 ## Our team name:
-!Deadlock :
+!Deadlock.
 
 ## Team member:
 1. Mahmod Zatari.
