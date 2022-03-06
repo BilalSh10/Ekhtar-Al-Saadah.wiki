@@ -1,5 +1,5 @@
 ## Ekhtar Al Sa'adah
-### about the association
+### About the association
 A cultural organisation based in Nazareth that promotes arts and theatre in the community, it holds several theatrical productions a year, provides a platform for established and emerging artists to display their work, and offers training in various domains to community members.
 
 ### Association’s activities:
