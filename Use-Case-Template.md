@@ -1,3 +1,12 @@
+| Name | Log in |
+| --- | --- |
+| Brief Description | Allows for the admin to access his personal page to manage the website as he like.|
+| Actors | Admin |
+| Pre-conditions | The user must be an admin with user name and password. |
+| Basic flow |  **1**. Admin Press “log in” button. <br /> **2**. The log in page display. <br /> **3**. The system asks the admin for a user name and password. <br /> **4**. The system verify the user name and the password. <br /> **5**. The system display the personal page for the admin.
+| Exception flow | **4-a**.The system does not recognize the user name or the password. <br /> **4-b**.  Shows to the user an error massage. 
+| Post conditions | The admin will enter his personal page successfully.
+
 | Name | Edit information about association  |
 | --- | --- |
 | Brief Description | This operation allows the admin to change the information about the association, he can add or remove texts and images.(The “About” tab in the navigation bar).|
@@ -16,6 +25,16 @@
 | Exception flow | **1**. An internet problem from the admin’s side, information can not be sent to the server, the admin gets an alert: “no internet connection”. <br /> **2**. Server problem, there is a problem on the server side, the admin receives a message: “Please retry this operation in a few minutes”. <br /> **3**. An added image is of incorrect format, the image can be of format jpeg only.<br /> **4**. The image’s size exceeds the size defined in the requirements. <br /> 
 | Post conditions | Modifications to the “gallery” page are saved on the server.
 
+| Name | Manage events  |
+| --- | --- |
+| Brief Description | Allows for the admin to add and modify the events in the website.|
+| Actors | Admin |
+| Pre-conditions | The admin must be successfully logged into the system. |
+| Basic flow |  **1**.  Press the “Manage events” button. <br /> **2**. the website shows the events that have been created. <br /> **3**.  press the “ + “ button. <br /> **4**. the system shows to the admin a form of the event to fill it, in other words it shows(the name of the event, description, photo). <br /> **5**. press “confirm” button to confirm adding the event. <br /> **6**. the event will be shown in the manage events page. 
+| Alternate flows| **3-a**. press on the event to modify it.<br />  **b**- the website shows the details of the event. <br /> **c**. the admin can modify one or more of (name the event, description, photo) or even delete it. <br /> **d**.  press “confirm” button to confirm the changes. 
+| Exception flow | **5-a**. A problem occurs in the server sends the error message “Please retry the operation in few minutes”. There is an internet connection on the admin’s part, the error message “Internet connection problem”.
+| Post conditions | An event has been added or modified successfully, the new changes will appear on the visitor’s page. |
+
 | Name | Join mailing list  |
 | --- | --- |
 | Brief Description | This operation registers the visitor’s email in a list, whose members are emails that get notifications when there is an upcoming event with information about it.|
@@ -25,5 +44,5 @@
 | Exception flow | **1**. An internet problem from the visitor’s side, information can not be sent to the server, the visitor gets an alert: “no internet connection”. <br /> **2**. Server problem, there is a problem on the server side, the admin receives a message: “Please retry this operation in a few minutes”. <br /> **3**. Invalid email, the user enters an invalid email address, and receives the message “The email address is invalid”. <br /> **4**. Email already registered in the mailing list, the visitor receives the message “This email address is already registered in our mailing list”.
 | Post conditions | The visitor’s email is registered in the database, he receives an email confirming this.
 
- 
+
                
