@@ -12,7 +12,7 @@
 7. In order to modify an existing article the admin presses the “modify article” button appearing next to it.
 8. The current textual information appears in a textbox, he can make changes to them, or to the image by pressing “delete image” or “replace image”, also there is a “delete article” button which deletes the article from the gallery, to save modifications the admin presses the “save” button.
 9. A request with the relevant information is sent to the server. 
-10. Server saves them in the database |
+10. Server saves them in the database. |
 
 | Actors | Admin |
 | Actors | Admin |
