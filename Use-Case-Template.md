@@ -4,4 +4,5 @@
 | Actors | Admin |
 | Pre-conditions | The admin must have successfully logged in the system. |
 | Basic flow | 1. The admin enters the “articles” page via the navigation bar in the homepage.
-               2. He presses the “Edit page” button.                      |
+               2. He presses the “Edit page” button.
+|
