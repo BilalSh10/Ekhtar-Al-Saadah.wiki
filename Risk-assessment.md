@@ -1,4 +1,4 @@
-## Risks:- 
+
 | # | Risk's type | Risk | Severity (1-3) | Probability (1-3) | Response /Prevention program
 | --- | --- | --- | --- | --- | --- |
 | 1 | Technology | Learning a New Technology | 2 | 1 | Take an online react & firebase course
