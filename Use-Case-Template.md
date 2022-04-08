@@ -16,6 +16,24 @@
 | Exception flow | **1**. An internet problem from the admin’s side, information can not be sent to the server, the admin gets an alert: “no internet connection”. <br /> **2**. Server problem, there is a problem on the server side, the admin receives a message: “Please retry this operation in a few minutes”. <br /> **3**. The image is of incorrect format, the image can be of format jpeg only.<br /> **4**. The image’s size exceeds the size defined in the requirements.
 | Post conditions | Modifications to the text and image appearing in the “About” page are saved on the server.
 
+| Name | Contact association  |
+| --- | --- |
+| Brief Description | This operation allows the website's visitor to contact the association by sending it a message.|
+| Actors | Website visitor |
+| Pre-conditions | The visitor must be on one of the website's page. |
+| Basic flow |  **1**. The visitor enters the “Contact us” page via the navigation bar in the homepage. <br /> **2**. The system shows three TextBoxes for receiving the inputs from the visitor, one for the visitor's name, one for his email address and one for the message content. <br /> **3**. The visitor fills the relevant information. <br /> **4**. The visitor presses the "send" button.
+| Exception flow | **1**. An internet problem from the visitor's side, information can not be sent to the server, the visitor gets an alert: “no internet connection”. <br /> **2**. Server problem, there is a problem on the server side, the visitor receives a message: “Please retry this operation in a few minutes”. <br /> **3**. The email address is invalid, the visitor gets the alert: "Invalid email address".
+| Post conditions | The message from the visitor is sent to the website's email address.
+
+| Name | Fill donation form |
+| --- | --- |
+| Brief Description | This operation allows the website's visitor to fill a donation form.|
+| Actors | Website visitor |
+| Pre-conditions | The visitor must be on one of the website's page. |
+| Basic flow |  **1**. The visitor enters the “Fill donation form” page via the navigation bar in the homepage. <br /> **2**. The system shows four TextBoxes for receiving the inputs from the visitor, one for the visitor's name, one for his cellphone number, one for his email address and one for the message content. <br /> **3**. The visitor fills the information. <br /> **4**. The visitor presses the "send" button.
+| Exception flow | **1**. An internet problem from the visitor's side, information can not be sent to the server, the visitor gets an alert: “no internet connection”. <br /> **2**. Server problem, there is a problem on the server side, the visitor receives a message: “Please retry this operation in a few minutes”. <br /> **3**. The email address is invalid, the visitor gets the alert: "Invalid email address".
+| Post conditions | The form is sent as a message to the website's email address.
+
 | Name | Manage articles  |
 | --- | --- |
 | Brief Description | This operation allows the admin to modify information about events shown in the articles section, he can enter textual and photographic descriptions of an event, replace or delete them to one already existing in the gallery.|
