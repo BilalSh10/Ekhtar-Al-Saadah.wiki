@@ -1,4 +1,4 @@
 ## Detailed DB design
-![](C:\Users\DELL\Downloads\Untitled Diagram)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/81863952/165600955-099f6eec-7eb6-4554-a25b-b32e74ef16ad.png)
 ## High level architecture
 ![Blank diagram (1)](https://user-images.githubusercontent.com/74425218/159185199-e4b03e8a-153d-42cb-b717-c7dec3a32a63.png)
