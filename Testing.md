@@ -2,22 +2,9 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Check the subscribing to website emailing list functionality | Check response on entering a valid email address that is not already registered in the database. | User must be on the website. | 1. Website visitor fills his email address in the relevant input field in the footer. 2. Then presses the “Subscribe” button. | sth@yahoo.com, sth@hotmail.com, sth@sth.com, sth@gmail.com | This alert is shown to the visitor: You were just added to our contact list! Then the email is saved in the database. | Alert: You were just added to our contact list! Then the email is saved in the database. | Pass
 | Check the subscribing to website emailing list functionality | Check response on entering a valid email address that is already registered in the database. | User must be on the website. | 1. Website visitor fills his email address in the relevant input field in the footer. 2. Then presses the “Subscribe” button. | sth@gmail.com | This alert is shown to the visitor: You are already registered to our mailing list. | Alert: You are already registered to our mailing list. | Pass
-Check the subscribing to website emailing list functionality	Check response on entering an invalid email address. (We mean of invalid REGEX format not if it exists)	User must be on the website.	1. Website visitor fills his email address in the relevant input field in the footer.
-2. Then presses the “Subscribe” button.	www.yahoo.com
-www.sth.com
-	This alert is shown to the visitor:
-This email address is invalid!	Alert:
-This email address is invalid!	Pass
-Check the submitting a review functionality	Check response on entering a valid review (that contains textual information)	User must be on the website.	1. Website visitor enters the “Submit a review” page through the link in the footer.
-2. The visitor fills his review in the input textbox section.
-3. Then presses the “Submit review” button.	“Review content is sth sth”	Your review was successfully saved!
-Review is saved in the database.	Alert:
-Your review was successfully saved!
-Review is saved in the database.	Pass
-Check the submitting a review functionality	Check response on entering an empty review 	User must be on the website.	1. Website visitor enters the “Submit a review” page through the link in the footer.
-2. Then presses the “Submit review” button.	Empty string	This alert is shown to the visitor next to the input textbox:
-! Please fill out this field	This alert is shown to the visitor next to the input textbox:
-! Please fill out this field	Pass
+| Check the subscribing to website emailing list functionality | Check response on entering an invalid email address. (We mean of invalid REGEX format not if it exists) | User must be on the website. | 1. Website visitor fills his email address in the relevant input field in the footer. 2. Then presses the “Subscribe” button. | www.yahoo.com, www.sth.com | This alert is shown to the visitor: This email address is invalid! | Alert: This email address is invalid! | Pass
+Check the submitting a review functionality | Check response on entering a valid review (that contains textual information) | User must be on the website. | 1. Website visitor enters the “Submit a review” page through the link in the footer. 2. The visitor fills his review in the input textbox section. 3. Then presses the “Submit review” button. | “Review content is sth sth” | Your review was successfully saved! Review is saved in the database. | Alert: Your review was successfully saved! Review is saved in the database. | Pass
+Check the submitting a review functionality | Check response on entering an empty review | User must be on the website. | 1. Website visitor enters the “Submit a review” page through the link in the footer. 2. Then presses the “Submit review” button. | Empty string | This alert is shown to the visitor next to the input textbox: ! Please fill out this field | This alert is shown to the visitor next to the input textbox: ! Please fill out this field | Pass
 Check the submitting a review functionality	Check response on internet connection problem from the visitor’s side	User must be on the website.	1. Website visitor enters the “Submit a review” page through the link in the footer.
 2. The visitor fills his review in the input textbox section.
 3. Then presses the “Submit review” button.	“Review content is sth sth”	This alert is shown to the visitor:
