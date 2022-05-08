@@ -1,16 +1,7 @@
 | Test ID | Description	| Pre-condition	| Test steps | Test data | Expected results | Actual results | Pass/Fail 
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Check the subscribing to website emailing list functionality | Check response on entering a valid email address that is not already registered in the database. | User must be on the website. | 1. Website visitor fills his email address in the relevant input field in the footer.
-2. Then presses the “Subscribe” button. | sth@yahoo.com
-sth@hotmail.com
-sth@sth.com
-sth@gmail.com | This alert is shown to the visitor:
-You were just added to our contact list!
-
-Then the email is saved in the database. | Alert:
-You were just added to our contact list!
-
-Then the email is saved in the database. | Pass
+| Check the subscribing to website emailing list functionality | Check response on entering a valid email address that is not already registered in the database. | User must be on the website. | 1. Website visitor fills his email address in the relevant input field in the footer. 2. Then presses the “Subscribe” button. | sth@yahoo.com, sth@hotmail.com, sth@sth.com, sth@gmail.com | This alert is shown to the visitor:
+You were just added to our contact list! Then the email is saved in the database. | Alert: You were just added to our contact list! Then the email is saved in the database. | Pass
 Check the subscribing to website emailing list functionality	Check response on entering a valid email address that is already registered in the database.	User must be on the website.	1. Website visitor fills his email address in the relevant input field in the footer.
 2. Then presses the “Subscribe” button.	sth@gmail.com
 	This alert is shown to the visitor:
