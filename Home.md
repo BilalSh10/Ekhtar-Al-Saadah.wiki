@@ -9,4 +9,6 @@ A cultural organisation based in Nazareth that promotes arts and theatre in the 
 
 ## About the project:
 The aim of the project is to build a website that helps the association in administering the events it holds; it will manage the booking and cancellation of reservations.
-It will provide information to the visitor about the association, it’s past and upcoming events, it will offer the ability to contact it, subscribe to it’s mailing list to get notifications about upcoming events, and fill a donation form.
+It will provide information to the visitor about the association, it’s past and upcoming events, it will offer the ability to contact it, subscribe to its mailing list to get notifications about upcoming events, and fill a donation form, as well as the ability to submit reviews.
+
+Link to website:  https://teatro-369c1.web.app/
